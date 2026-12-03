@@ -1,0 +1,79 @@
+[
+  {
+    "shot": 1,
+    "start": 0.0,
+    "duration": 3.0,
+    "beat": "attention",
+    "visual": "市场/超市干货区，女主拿起一片颜色橙亮均匀的陈皮对光看，眉头一皱（反常识开场）",
+    "dialogue": "挑陈皮，越漂亮的我越不买。",
+    "subtitle": "挑陈皮 别挑漂亮的",
+    "sfx": "环境音 + 反常识点「咚」",
+    "transition": "切"
+  },
+  {
+    "shot": 2,
+    "start": 3.0,
+    "duration": 4.0,
+    "beat": "interest",
+    "visual": "白底泡水对比·左杯：鲜艳工艺皮入水，汤色转暗发浑（实拍）",
+    "dialogue": "艳得发亮的，多半是工艺皮，一泡就现形。",
+    "subtitle": "工艺皮 · 泡水现形",
+    "sfx": "水声",
+    "transition": "叠"
+  },
+  {
+    "shot": 3,
+    "start": 7.0,
+    "duration": 5.0,
+    "beat": "interest",
+    "visual": "白底泡水对比·右杯：天然生晒皮入水，汤色清亮金黄；皮面褶皱自然、内囊清晰的微距特写（实拍）",
+    "dialogue": "真正的好皮是太阳晒出来的，颜色不匀，香气才匀。",
+    "subtitle": "天然生晒 · 汤色清亮",
+    "sfx": "水声 + 清亮「叮」",
+    "transition": "切"
+  },
+  {
+    "shot": 4,
+    "start": 12.0,
+    "duration": 4.0,
+    "beat": "desire",
+    "visual": "厨房场景（AI 演人）：女主掀开汤锅盖，热气升起，投入两片陈皮",
+    "dialogue": "煲汤丢两片，整锅都是柑香。",
+    "subtitle": "一锅汤的柑香秘密",
+    "sfx": "掀盖声 + 汤沸",
+    "transition": "切"
+  },
+  {
+    "shot": 5,
+    "start": 16.0,
+    "duration": 4.0,
+    "beat": "desire",
+    "visual": "餐桌场景（AI 演人）：家人喝汤满足的表情，暖光",
+    "dialogue": "新会的柑，太阳晒足，时间陈足。",
+    "subtitle": "新会产地 · 天然生晒 · 足年陈化",
+    "sfx": "BGM 上扬",
+    "transition": "叠"
+  },
+  {
+    "shot": 6,
+    "start": 20.0,
+    "duration": 4.0,
+    "beat": "desire",
+    "visual": "产品特写：袋面书法标 + 金塔纹光效（Motion 叠加），开袋倒出果皮的真实特写",
+    "dialogue": "就是这一袋，天然生晒的新会陈皮。",
+    "subtitle": "袋面即证 · 天然生晒",
+    "sfx": "果皮沙沙声",
+    "transition": "切"
+  },
+  {
+    "shot": 7,
+    "start": 24.0,
+    "duration": 6.0,
+    "beat": "action",
+    "visual": "落版：产品主视觉定版（深枣红底 + 金字字卡，Motion 代码做），购物车点击动效",
+    "dialogue": "点击小黄车，给家里汤锅添点太阳味。",
+    "subtitle": "点击小黄车 · 天然生晒新会陈皮",
+    "sfx": "CTA「叮」",
+    "transition": "淡出"
+  }
+]
