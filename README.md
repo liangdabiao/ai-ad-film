@@ -49,6 +49,7 @@ ai-ad-film/
 ├── references/
 │   ├── product-and-brand.md
 │   ├── format-and-script.md
+│   ├── creative-directing.md
 │   ├── motion-and-production.md
 │   ├── production-playbook.md
 │   ├── asset-system.md
@@ -61,6 +62,17 @@ ai-ad-film/
 └── examples/
     └── test1-chenpi/
 ```
+
+## 创作方法
+
+`doc.md` 是主方法论文档，完整保留原文的创作骨架与案例。`references/creative-directing.md` 把这些方法展开为操作步骤，并单独标注制作补充：
+
+- 从购买理由、挑选标准和产品记忆点开始，而不是先找漂亮镜头。
+- 把概念展开成吸引、升级、转折、释放和产品回收。
+- 用信息、视觉、情绪和产品地位设计镜头递进。
+- 用“起始状态—触发动作—可见变化—结果特写—产品回收”设计实体产品演示。
+- 为静物镜头设计真实动作、景别、光线、形态对照或声音，不靠静物自己动。
+- 设计节奏、文案、声音基调和结尾记忆，而不只检查时长与技术规格。
 
 ## 生产规范
 
