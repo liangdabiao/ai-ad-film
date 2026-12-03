@@ -108,7 +108,7 @@ ai-ad-film/
 
 本 Skill 整理自公开流传的《用 AI 制作商业广告片》方法论文（含 Knockin'、红牛 Stratos、
 Duolingo 等公开案例），`references/source-article.md` 为原文存档，版权归原作者所有，
-仅作学习交流之用，如有侵权请联系删除。脚本与模板部分为原创实现，采用 MIT 许可。
+仅作学习交流之用，如有侵权请联系删除。脚本与模板部分为原创实现，采用 MIT 许可。感谢社区支持： https://linux.do
 
 ## License
 
